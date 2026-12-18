@@ -1,0 +1,12 @@
+ultralytics==8.4.246
+numpy==2.4.6
+Pillow==13.0.0
+torch==2.14.1
+torchvision==0.29.1
+
+pandas==2.2.3
+matplotlib==3.10.8
+ipython==9.19.1
+PyYAML==6.0.3
+
+
